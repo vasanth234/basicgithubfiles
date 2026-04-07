@@ -1,0 +1,3 @@
+#errorMessage {
+  visibility: hidden; /* Keep space reserved to avoid layout jump */
+}
